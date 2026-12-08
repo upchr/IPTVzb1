@@ -10,6 +10,7 @@
 | FongMi影视 | v5.3.2  | [下载](https://github.com/youhunwl/TVAPP/tree/refs/heads/main/%E5%BD%B1%E8%A7%86/FongMi%E5%BD%B1%E8%A7%86) | ✅   | 蜂蜜影视，请对照文件夹里版本说明下载 | 
 | OK影视                  | v5.0.7 | [下载](https://github.com/youhunwl/TVAPP/tree/main/%E5%BD%B1%E8%A7%86/OK%E5%BD%B1%E8%A7%86) | 🟢    | 标准版 [安卓5专版下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/OK影视/安卓5专版) |
 | OK影视Pro               | v5.1.0 | [下载](https://github.com/frxz751113/TV-app/blob/main/%E5%BD%B1%E8%A7%86/OK%E5%BD%B1%E8%A7%86/README.md) | 🟢    | 多了在线字幕/弹幕搜索、VLC（电视版）、MPV（手机版），以上功能都需要在Pro版的设置点击关于激活看广告激活Pro功能，介意请用标准版 | 
+| 猫窝Meow | v1.5.6 | [下载](https://github.com/upchr/meow/releases/latest) | 🟢 | 开源跨端影视客户端（GPL-3.0），手机/电脑/电视/NAS 同源同进度，需自行导入源配置 |
 
 
 ## Github RAW 加速服务  影视接口https://github.com/woshishiq1/hipy-drpy/blob/main/dr/dr2.json
